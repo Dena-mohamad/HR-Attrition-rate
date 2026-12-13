@@ -15,6 +15,20 @@ End-to-end analysis of employee attrition for a 1,470-employee dataset: a Power 
 
 Findings are associations from a single snapshot, not proven causes. Some segments are small (about 80 people), so those rates are indicative. See the presentation for the full story and recommendations.
 
+## Dashboard preview
+
+**HR Overview**
+
+![HR Overview](images/01_hr_overview.png)
+
+**Attrition Analysis**
+
+![Attrition Analysis](images/02_attrition_analysis.png)
+
+**Key findings and recommendations**
+
+![Business Insights](images/03_business_insights.png)
+
 ## Repository contents
 
 | Folder | File | What it is |
@@ -23,6 +37,7 @@ Findings are associations from a single snapshot, not proven causes. Some segmen
 | `sql/` | `attrition_by_department_by_job_role.sql` | Joins the employee fact table to the Department and Job Role dimensions; returns attrition count and average monthly income per department and role, sorted by attrition count |
 | `python/` | `Employees_Experience_Levels.ipynb` | Classifies employees by total working years (Junior < 5, Mid 5-9, Senior 10+) and summarises headcount per level |
 | `presentation/` | `HR_Attrition_Insights.pptx` | 9-slide stakeholder briefing: who is leaving, why, four recommended actions, and decisions needed |
+| `images/` | `*.png` | Screenshots of the three dashboard pages |
 | `data/` | `HR_Employee_Attrition.csv` | Source dataset (1,470 rows, 35 columns) |
 
 ## SQL
